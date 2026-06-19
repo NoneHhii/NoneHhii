@@ -1,7 +1,7 @@
 # 👋 Hi, I’m Jiikayss 
 
 🎓 I’m a Software Engineering student.  
-💻 Interests: Web Development (React, Flutter).  
+💻 Interests: Mobile Development (React, Flutter).  
 🎸 Hobbies: Playing classical guitar & writing stories.  
 
 ---
